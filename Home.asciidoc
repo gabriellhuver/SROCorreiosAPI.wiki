@@ -1,6 +1,8 @@
 Welcome to the SROCorreiosAPI wiki!
 
 How to use:
+
+***
 public class test {
 	public static void main(String[] args) {
 		SROCorreiosAPI correiosAPI = new SROCorreiosAPI();
